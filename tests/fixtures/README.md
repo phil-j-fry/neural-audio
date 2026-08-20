@@ -11,7 +11,7 @@ Licensed MIT, Copyright (c) 2015 OpenBCI. The full text is in [LICENSE](LICENSE)
 Files were renamed from the originals to remove spaces; contents are
 byte-identical, so the hashes here match the files as downloaded.
 
-Characterization and per-channel statistics: [docs/fixtures.md](docs/fixtures.md)
+Characterization and per-channel statistics: [docs/fixtures.md](../../docs/fixtures.md)
 
 ## 10-Seconds-Noise-Test-Ganglion.txt
 
